@@ -379,7 +379,7 @@ p1<-ggplot(df_reads, aes(x = reads)) +
   theme_classic(base_size = 18)
 p1
 
-ggsave(p1, file = "../myresults/rare.png")
+ggsave(p1, file = "../myresults/rarefaction_depth_assessment.png")
 
 # We want to cut off samples with low reads because they're less accurate.
 # Choose which to cut out
